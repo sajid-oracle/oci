@@ -65,7 +65,7 @@ Add email node and connect to Benefits Policy Advisor. Input for the email node 
 
 ## Begin Adventure
 
-1. Create Agentic App including Actions and Testing
+1. Build a Workflow Agent
 
 
     ![Adventure Flow – Agent App Command Center](images/workflow-agent-prc-image1.jpg)
@@ -137,9 +137,9 @@ Add email node and connect to Benefits Policy Advisor. Input for the email node 
 
 11. Here you’ll enter the prompt information for this node.  You want the workflow to determine whether the user is asking a query about procurement policies or trying to work with existing or create requisitions.
 
-    > (1) Enter the **User Prompt**.  To streamline this step, we've pre-created the prompt. The prompt text is available in the copy block below or from the downloadable file provided in the pre-requisites for this lab.<br>
+    > (1) Enter the **User Prompt**.  To streamline this step, we've pre-created the prompt. The prompt text is available in the copy block below.<br>
 
-    > (2) Enter the **Output Specification**.  To streamline this step, we've pre-created the prompt. The prompt text is available in the copy block below or from the downloadable file provided in the pre-requisites for this lab.<br>
+    > (2) Enter the **Output Specification**.  To streamline this step, we've pre-created the prompt. The prompt text is available in the copy block below.<br>
 
     > (3) Click the **x** icon in the top right corner of the Agent panel to close the panel.  Your work is always auto-saving.
 
@@ -179,14 +179,14 @@ Return only the userIntent value.
 </details>
 ```
 
-12. Your next node will be a Switch.  This will enable the workflow to determine to appropriate route for this request.
+12. Your next node will be a Switch.  This will enable the workflow to determine appropriate route for this request.
 
     > (1) Click the  **Black Circle Icon** at the bottom of your newly created Get User Intent node and drag to the **open space** in the box below.<br>
-    > (2) Release the mouse once in the drag is complete.
+    > (2) Release the mouse once the drag is complete.
 
     ![Add Node](images/workflow-agent-prc-image12.jpg)
 
-13. You will select the Switch node. 
+13. You will select the Switch node.
 
     > (1) Select  **Switch** from the list of available nodes.  You can scroll to find it or use the Search nodes filter at the top of the list.
 
@@ -200,7 +200,7 @@ Return only the userIntent value.
 
     ![Create Switch Node](images/workflow-agent-prc-image14.jpg)
 
-15. Slide 16:  There’s only one option here, so you can select it.
+15. There’s only one option here, so you can select it.
 
     > (1) Select **Get Intent** from the list.  There’s only a few more clicks to go.
 
@@ -239,15 +239,15 @@ Return only the userIntent value.
 
     > (1) **Hover** over **Route based on intent** switch node to see the optional routes.<br>
     > (2) Click and Drag from the **Requisition** black circle icon to the **open space** below.<br>
-    > (3) Release the mouse once in the drag is complete.
+    > (3) Release the mouse once the drag is complete.
 
     ![Add route for Requisition agent](images/workflow-agent-prc-image20.jpg)
 
-21. For the QueryBenefit route, you’ll want the Workflow to call the seeded AIA Benefits Agent.  So, this route will call an Agent.
+21. For the Requisition route, you’ll want the Workflow to call the Purchase Requisition Business Object Agent created in the previous lab.
 
-    > (1) Select **Agent** from the resulting dropdown. 
+    > (1) Select **Agent** from the resulting dropdown.
 
-    ![Add route for Purch Req agent](images/workflow-agent-prc-image21.jpg)
+    ![Add route for Purchase Req agent](images/workflow-agent-prc-image21.jpg)
 
 22. You can name this node and specify the Agent that it calls.
 
@@ -265,7 +265,7 @@ Return only the userIntent value.
 
     ![Select Agent and begin to enter message](images/workflow-agent-prc-image23.jpg)
 
-24. You need to specify the value of the message field.  To do that, you’ll set the message field to the inputMessage.  If you know the proper syntax you can just enter it.   Alternatively, and what you’ll do here is use the drop down to select it from the system of available variables
+24. You need to specify the value of the message field.  To do that, you’ll set the message field to the inputMessage.  If you know the proper syntax you can just enter it.   Alternatively, what you’ll do here is use the drop down to select it from the system of available variables
 
 
     > (1) Click **System** from the resulting dropdown menu.
@@ -292,24 +292,24 @@ Return only the userIntent value.
 
     > (1) **Hover** over **Route based on intent** switch node to see the optional routes.<br>
     > (2) Click and Drag from the **Policy** black circle icon to the **open space** below.<br>
-    > (3) Release the mouse once in the drag is complete.
+    > (3) Release the mouse once the drag is complete.
 
     ![Add route for Policy agent](images/workflow-agent-prc-image27.jpg)
 
-28. For the Policy route, you’ll want the Workflow to call the Business Object agent that you created in Lab 1.  So, this route will also call an Agent.
+28. For the Policy route, you’ll want the Workflow to call the seeded AIA Procurement Policy Advisor Agent.
 
-    > (1) Select **Agent** from the resulting dropdown. 
+    > (1) Select **Agent** from the resulting dropdown.
 
     ![Add route for Policy agent](images/workflow-agent-prc-image28.jpg)
 
-29. You can probably see where this is headed.  You now need to Node name and the Agent to be called for this route.
+29. You can probably see where this is headed.  You now need to configure Node name and the Agent to be called for this route.
 
     > (1) Enter **Procurement Policy Advisor** in the Name field. <br>
     > (2) **Scroll down** to specify the Agent.
 
     ![Name your node](images/workflow-agent-prc-image29.jpg)
 
-30. Specify that this node will use your AIA Procurement Policy Advisor from the previous lab.
+30. Specify that this node will use AIA Procurement Policy Advisor.
 
 
     > (1) Type **AIA** and select **AIA Procurement Policy Advisor** from the resulting dropdown. <br>
@@ -320,7 +320,7 @@ Return only the userIntent value.
 
 31. Before you start testing you can take a few seconds to pretty up your workflow layout.  We don’t need Pit Crew members tripping over things.<br>
 
-    > (1) Optionally click the **Prettify** icon on the top toolbar to clean-up and/or redd up the layout.<br>
+    > (1) Optionally click the **Prettify** icon on the top toolbar to clean-up and/or organize the layout.<br>
     > (2) Optionally click the **Zoom to Fit** icon on the top toolbar to make sure everything fits on your screen.  I know, we should’ve told you this earlier.<br>
     > (3) Optionally click and drag to reposition your visualization.  You can click individual items or click near the top to drag the whole diagram.<br>
     > (4) Click on debug to test your agent 
@@ -374,7 +374,7 @@ Return only the userIntent value.
 
     ![Success](images/workflow-agent-prc-image37.jpg)
 
-38. You can use the link to drill directly to your Requisition in Purchasing.
+38. You can use the link to drill directly to your Requisition.
 
 
     > (1) Click the **Open purchase requisition details** link.
@@ -553,4 +553,4 @@ With AI Agent Studio, you can easily extend preconfigured workflows, and build n
 
 * **Author** - Stephen Chung, Principal SaaS Cloud Technologist; Sajid Saleem, Master Principal SaaS Cloud Technologist; Charlie Moff, Distinguished SaaS Cloud Technologist
 * **Contributors** - The AI Adventure Team (Gus, Sajid, Casey, Stephen, Sohel, Xavier, Charlie, Ray)
-* **Last Updated By/Date** - Sajid Saleem/Charlie Moff, October 2026
+* **Last Updated By/Date** - Sajid Saleem/Charlie Moff, November 2026
