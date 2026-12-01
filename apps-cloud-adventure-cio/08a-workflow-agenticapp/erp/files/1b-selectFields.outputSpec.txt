@@ -7,7 +7,7 @@
       "items": {
         "type": "object",
         "properties": {
-          "invoiceNumber": {
+          "invoice#": {
             "type": "string"
           },
           "businessUnitName": {
@@ -36,13 +36,13 @@
           }
         },
         "required": [
-          "invoiceNumber",
+          "invoice#",
           "businessUnitName",
           "supplier",
           "purchaseOrderNumber",
           "invoiceAmount",
           "approvalStatus",
-          "invoicedDate",
+          "invoiceDate",
           "riskLevel",
           "matchedPO"
         ],
