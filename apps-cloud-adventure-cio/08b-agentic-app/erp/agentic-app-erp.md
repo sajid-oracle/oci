@@ -64,7 +64,7 @@ Estimated Time: 10-15 minutes
 7. At the very bottom of the App Settings panel, the Page Options section shows various layout options.
 
 
-    > (1) Select the 2nd icon that depicts two equal sized columns.
+    > (1) Select the 3nd icon that depicts Column 1 (wide) and Column 2 (narrow).
 
     ![Select Two Columns](images/agenticapp-erp-image7.jpg)
 
@@ -120,7 +120,7 @@ Estimated Time: 10-15 minutes
 14. You want one more step for your Action.  You want the Agents to refresh.
 
 
-    > (1) Click in the **Add Step** box and select **Refresh** from the resulting dropdown. 
+    > (1) Click in the **Add Step** box and select **Refresh Agents** from the resulting dropdown. 
 
     ![Add Action Step](images/agenticapp-erp-image14.jpg)
 
@@ -134,7 +134,7 @@ Estimated Time: 10-15 minutes
 16. Agentic Apps can have priority actions, so you’ll want those actions to automatically refresh when this action is executed..
 
 
-    > (1) Click in the **Checkbox** box next to **Allow refresh priority actions** <br>
+    > (1) Click in the **Checkbox** box next to **Also refresh priority actions** <br>
     > (2) Click the **Play** icon on the bottom toolbar to see how your Agentic App looks so far.
 
     ![Set Refresh](images/agenticapp-erp-image16.jpg)
