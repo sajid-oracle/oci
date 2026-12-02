@@ -6,7 +6,7 @@ AI Agent Studio for Fusion Applications is a comprehensive platform for creating
 
 ### Objectives
 
-Create an Agent Workflow that can be used as part of an Agentic App.  This lab will create a workflow that leverages Sales Orders from the Order Management module or Oracle SCM Cloud.
+Create an Agent Workflow that can be used in an Agentic App.  This lab will create a workflow that leverages Invoices from the Payables module in Oracle ERP Cloud.
 
 In this activity you will use Oracle Fusion AI Agent Studio to
 * Create an Agent Workflow from a pre-defined partially completed workflow.
@@ -210,13 +210,13 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 5. You’ll now create a workflow that will eventually be leveraged by an Agentic App in a future lab.  We’ve created a workflow template with a couple of pre-defined steps to save time.  You’ll make a copy of that template and add additional nodes.
 
     > (1) Type **AIAT** in the Search field and press the **<Enter>** key.<br>
-    > (2) Look for the Workflow named **AIAT Invoce Workflow** and click the **Duplicate** icon in on the right side of that row.
+    > (2) Look for the Workflow named **AIAT Invoice Workflow** and click the **Duplicate** icon in on the right side of that row.
 
     ![Copy Workflow Template](images/workflow-agenticapp-erp-image5.jpg)
 
 6. Workflow Settings: Details
 
-    > (1) Enter **CIOXX YYY Invoice Workflow** in the Name field, where XX is replaced with your user number and YYY is replaced with your initials.  You can completed replace the field name or edit the existing field. <br>
+    > (1) Enter **CIOXX YYY Invoice Workflow** in the Name field, where XX is replaced with your user number and YYY is replaced with your initials.  You can completely replace the field name or edit the existing field. <br>
 
     > (2) Click on **Create**
 
@@ -228,14 +228,14 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
     ![Review Workflow Node](images/workflow-agenticapp-erp-image7.jpg)
 
-8. The first thing you want to do it create a Business Object node to access the AP Invoices.
+8. The first thing you want to do is create a Business Object node to access the AP Invoices.
 
     > (1) Click the  **Black Circle Icon** under the play icon and drag to empty space directly below it. <br>
     > (2) Release the mouse once the drag is complete.
 
     ![Add Node](images/workflow-agenticapp-erp-image8.jpg)
 
-9. A dropdown list appears with a list of available nodes.  Pick Business Object Function from the resulting dropdown list or use the Search nodes field.
+9. A dropdown list appears with a list of available nodes.  Select Business Object Function from the resulting dropdown list or use the Search nodes field.
 
     > (1) Select  **Business Object Function** from the dropdown list
 
@@ -244,7 +244,7 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 10. Now you can define your Business Object
 
     > (1) Enter **Get Invoices** in the Name field <br>
-    > (2) Select Type **AIA** in the **Business Object** field and select **AIA Payables Invoice BO** from the Business Object dropdown. <br>
+    > (2) Type **AIA** in the **Business Object** field and select **AIA Payables Invoice BO** from the Business Object dropdown. <br>
     > (3) Select **getInvoiceByInvoiceDateRange** from the **Function** dropdown. <br>
     > (4) Scroll down.
 
@@ -258,7 +258,7 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
     ![Complete Business Object Panel](images/workflow-agenticapp-erp-image11.jpg)
 
-12. Next, you’ll add an LLM node.  This node will define the specific columns/fields from the Get Invoices object that you’ll make available to the wokflow.
+12. Next, you’ll add an LLM node.  This node will define the specific columns/fields from the Get Invoices object that you’ll make available to the workflow.
 
     > (1) Hover over the **Get Invoices** node, click the  **Black Circle Icon** that appears and drag to empty space directly below it<br>
     .<br>
@@ -266,9 +266,9 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
     ![Add LLM Node](images/workflow-agenticapp-erp-image12.jpg)
 
-13. A dropdown list appears with a list of available nodes.  Pick LLM from the resulting dropdown list or use the Search nodes…field
+13. A dropdown list appears with a list of available nodes.  Select LLM from the resulting dropdown list or use the Search nodes… field
 
-    > (1) Select  **LLM** from the dropdown list
+    > (1) Select **LLM** from the dropdown list
 
     ![Add LLM Node](images/workflow-agenticapp-erp-image13.jpg)
 
@@ -284,7 +284,7 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
     > (1) Enter the **User Prompt**.  To streamline this step, we've pre-created the prompt. The prompt text is available in the ***copy block*** below.<br>
 
-    > (2) Enter the **Output Specification**.  To streamline this step, we've pre-created the prompt. The prompt text is available in the ***copy block*** below.<br>
+    > (2) Enter the **Output Specification**.  To streamline this step, we've pre-created the output specification. The output specification text is available in the ***copy block*** below.<br>
 
     > (3) Click the **x** icon in the top right corner to close the panel.  
 
@@ -293,7 +293,7 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
   **User Prompt**:
       ```  text
-      <details> <summary>Specifies the Sales Order column attributes to be used in this workflow.</summary>
+      <details> <summary>Specifies the Invoice column attributes to be used in this workflow.</summary>
       <copy>
      Based on the output from {{$context.$nodes.GET_INVOICES.$output}}, extract a list of invoices with columns Invoice#, Business Unit Name, Supplier, Purchase Order Number, Invoice Amount, Approval Status and Invoice Date in the format of YYYY-MM-DD. 
 
@@ -370,7 +370,7 @@ Set matchedPO to Purchase Order Number if Purchase Order Number is not null or i
       </details>
       ```
 
-16. Next, you’ll connect your Select Fields LLM node to the existing For Each Invoice Node.  You can re-arrange your existing nodes via drag and drop or use the prettify icon at in the top toolbar to straighten up your nodes, as shown below.
+16. Next, you’ll connect your Select Fields LLM node to the existing For Each Invoice Node.  You can re-arrange your existing nodes via drag and drop or use the prettify icon in the top toolbar to organize your nodes, as shown below.
 
     > (1) Optionally click the **Prettify** icon in the top toolbar to straighten your diagram.  You can also zoom in and out as desired.<br>
     > (2) Hover over the **Select Fields** node and drag to the top center of the **For Each Invoice**.  <br>
@@ -378,7 +378,7 @@ Set matchedPO to Purchase Order Number if Purchase Order Number is not null or i
 
     ![Connect LLM And Loop Nodes](images/workflow-agenticapp-erp-image16.jpg)
 
-17. You have one final node to add and that is a node that will prepare and format the output from this workflow.  You’ll add this to the end of the For Each Invoice node.
+17. You have one final node to add that will prepare and format the output from this workflow.  You’ll add this to the end of the For Each Invoice node.
 
 
     > (1) Hover over the bottom of the **For Each Invoice** node, click the  **Black Circle Icon** that appears and drag to empty space directly below it.<br>
@@ -409,7 +409,7 @@ Set matchedPO to Purchase Order Number if Purchase Order Number is not null or i
 
  **User Prompt for Prepare Output node**:
     ```text
-    <details> <summary>Details Sales Order data sources and output instructions.</summary>
+    <details> <summary>Details Invoice data sources and output instructions.</summary>
 <copy>
 # ROLE
 
@@ -498,7 +498,7 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
     ![Enable actions for widgets](images/workflow-agenticapp-erp-image21.jpg)
 
-22. Congratulations, you’ve completed your workflow configuration.  You won’t test here as you’ll save the testing until after you’ve used this workflow in an Agentic App.  You do need to Publish this workflow, though, to make it available to the Agentic App.
+22. Congratulations, you’ve completed your workflow configuration.  You won’t test here as you’ll save the testing until after you’ve used this workflow in an Agentic App.  You do need to Publish this workflow, to make it available to the Agentic App.
 
     > (1) Confirm that there are no bugs/errors showing on the bottom toolbar and then click the **Publish** button and press **Publish** again in the **Confirm Publish** popup window.
 
@@ -526,4 +526,4 @@ With AI Agent Studio, you can easily extend preconfigured workflows, and build n
 
 * **Author** - Stephen Chung, Principal SaaS Cloud Technologist; Sajid Saleem, Master Principal SaaS Cloud Technologist; Charlie Moff, Distinguished SaaS Cloud Technologist
 * **Contributors** - The AI Adventure Team (Gus, Sajid, Casey, Stephen, Sohel, Xavier, Charlie, Ray)
-* **Last Updated By/Date** - Sajid Saleem/Charlie Moff, October 2026
+* **Last Updated By/Date** - Sajid Saleem/Charlie Moff, December 2026

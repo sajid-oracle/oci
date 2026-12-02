@@ -8,7 +8,7 @@ AI Agent Studio for Fusion Applications is a comprehensive platform for creating
 
 In this activity you will use Oracle Fusion AI Agent Studio to
 * Create an Agentic Application 
-* Add Specialized Agent Workflows and nodes that use AI Invoice Transactions and a Policy Model for risk assessment
+* Add Specialized Agent Workflows that use AI Invoice Transactions and a Policy Model for risk assessment
 * Define Agentic App Actions
 * Test Agentic App
 
@@ -76,7 +76,7 @@ Estimated Time: 10-15 minutes
 
     ![Select Left Column](images/agenticapp-erp-image8.jpg)
 
-9. Next, you’ll add a Section on the right.
+9. Next, you’ll configure the Section on the right.
 
 
     > (1) Click the **Add Section** box on the right, enter **AIA** in the **Search by agent name** field, and select **AIA Invoice Reviewer** from the resulting dropdown box.   <br>
@@ -93,7 +93,7 @@ Estimated Time: 10-15 minutes
 
     ![Review and edit](images/agenticapp-erp-image10.jpg)
 
-11. You can add additional capabilities like like Actions and Communications (e.g. Powerpoint, Word, PDF, Email, Text and Podcasts).    You’ll setup a new Action.
+11. You can add additional capabilities like Actions and Communications (e.g. Powerpoint, Word, PDF, Email, Text and Podcasts). You’ll create a new Action.
 
 
     > (1) Click on the **Agentic App** definition icon on the bottom toolbar (2nd icon from the left). <br>
@@ -101,7 +101,7 @@ Estimated Time: 10-15 minutes
 
     ![Add Action](images/agenticapp-erp-image11.jpg)
 
-12. You can add additional capabilities like Actions and Communications (e.g. Powerpoint, Word, PDF, Email, Text and Podcasts).    You’ll setup a new Action.
+12. Configure the Action.
 
 
     > (1) Change the **Display Name** in the Edit Action panel to **Review Invoice**. <br>
@@ -124,7 +124,7 @@ Estimated Time: 10-15 minutes
 
     ![Add Action Step](images/agenticapp-erp-image14.jpg)
 
-15. You can specify which or your included Agents you want to refresh.
+15. You can specify which of your included Agents you want to refresh.
 
 
     > (1) Click in the **Select refresh targets** and select **AIA Invoice Reviewer** from the dropdown.
@@ -143,7 +143,7 @@ Estimated Time: 10-15 minutes
 
 
     > (1) Note that the Agentic App provides a summary of your Invoice Risk Levels. <br> 
-    > (2) You want to review the Risk associated to the Invoice with the **High** risk level.  Click the **Review** button next to an Invoice with a High Risk Level.
+    > (2) You want to review the Invoice associated with the **High** risk level.  Click the **Review** button next to an Invoice with a High Risk Level.
 
     ![Select High Risk](images/agenticapp-erp-image17.jpg)
 
@@ -182,4 +182,4 @@ With AI Agent Studio, you can easily extend preconfigured workflows, and build n
 
 * **Author** - Stephen Chung, Principal SaaS Cloud Technologist; Sajid Saleem, Master Principal SaaS Cloud Technologist; Charlie Moff, Distinguished SaaS Cloud Technologist
 * **Contributors** - The AI Adventure Team (Gus, Sajid, Casey, Stephen, Sohel, Xavier, Charlie, Ray)
-* **Last Updated By/Date** - Sajid Saleem/Charlie Moff, October 2026
+* **Last Updated By/Date** - Sajid Saleem/Charlie Moff, December 2026
