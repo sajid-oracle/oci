@@ -21,7 +21,7 @@ Estimated Time: 10-15 minutes
 ****Please Note**** This adventure requires the entry of a User Prompt and an Output Specifications. To streamline typing and eliminate any typing errors, these are shown in-line in the guide below and also available in the copy blocks below.<br><br>
 **User Prompt for Select Fields node**:
 ``` text
-<details> <summary>Specifies the Sales Order column attributes to be used in this workflow.</summary>
+<details> <summary>Specifies the Invoice column attributes to be used in this workflow.</summary>
 <copy>
 Based on the output from {{$context.$nodes.GET_INVOICES.$output}}, extract a list of invoices with columns Invoice#, Business Unit Name, Supplier, Purchase Order Number, Invoice Amount, Approval Status and Invoice Date in the format of YYYY-MM-DD. 
 
@@ -100,7 +100,7 @@ Set matchedPO to Purchase Order Number if Purchase Order Number is not null or i
 **User Prompt for Prepare Output node**:
 ```text
 <details>
-  <summary>This prompt prepares sales order data to be displayed nicely in Agentic Application</summary>
+  <summary>This prompt prepares invoice data to be displayed nicely in Agentic Application</summary>
 <copy>
 # ROLE
 
@@ -494,7 +494,7 @@ The workflow agent then display the list of invoices using Multi-Record Widget f
 
     > (1) Click the **On** option for the **Enable Actions for the widgets** options under **App Experience**<br>
     > (2) Type **Multi** in the **Select the widgets you want to use** field and select **MultiRecord** from the resulting dropdown.<br>
-    > (3) Click the **x** icon in the top right corner of the Business Object panel to close the panel. 
+    > (3) Click the **x** icon in the top right corner of the Business Object panel to close the panel.
 
     ![Enable actions for widgets](images/workflow-agenticapp-erp-image21.jpg)
 
